@@ -4,25 +4,60 @@
 <meta charset="UTF-8">
 <title>Housing Business Supply</title>
 <style>
-	header {
-		text-align: center;
-	}
-	body {
-		background-color: aqua
-	}
-</style>
-	
+body {
+margin: 0;
+font-family: Arial, sans-serif;
+background-color: aqua;
+}
 
+header {
+text-align: center;
+padding: 16px;
+}
+
+.items {
+display: flex;
+justify-content: center;
+align-items: flex-start;
+gap: 48px;
+padding: 20px;
+flex-wrap: wrap;
+}
+
+.item {
+text-align: center;
+}
+
+.item img {
+display: block;
+width: 220px;
+height: 180px;
+object-fit: cover;
+margin-top: 8px;
+}
+</style>
 </head>
-<header>  <h1> Housing Business Supply </h1> </header>
 <body>
-<p> &nbsp;What we will be selling:</p>	
-<li>Shower Curtains</li>
-<li>Cleaning Supplies</li>
-<li>Furniture</li>
-<li>Kitchen Items</li>
-<li>Bedroom Sets</li>
-<img src="House.JPEG">
-<img src="c"
+<header>
+<h1>Housing Business Supply</h1>
+</header>
+
+<main class="items">
+<section class="item">
+<p>What we will be selling: Kitchen Appliances</p>
+<img src="Kitchen Appliances.JPEG" alt="Kitchen Appliances">
+</section>
+
+<section class="item">
+<p>Shower Curtains</p>
+<img src="curtain.JPEG" alt="Shower Curtains">
+</section>
+
+<section class="item">
+<p>Couches</p>	
+<img src="Couch.JPEG" alt="Couches">	
+</section>
+
+</main>
 </body>
 </html>
